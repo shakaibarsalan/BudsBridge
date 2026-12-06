@@ -258,7 +258,7 @@ Every release is built from this repository by the [release workflow](.github/wo
 
 Built by **Muhammad Shakaib Arsalan**, for my own buds first.
 
-[Portfolio](https://shakaib.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan) · [GitHub](https://github.com/shakaibarsalan)
+[Portfolio](https://shakaib.tech) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan) · [GitHub](https://github.com/shakaibarsalan)
 
 ## License
 
